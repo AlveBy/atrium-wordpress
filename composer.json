@@ -20,16 +20,16 @@
     ],
     "require": {
         "php": "^8.3",
-        "alveby/atrium": "^0.2",
+        "alveby/atrium": "^0.3",
         "illuminate/console": "^13.0",
         "illuminate/database": "^13.0",
         "illuminate/support": "^13.0"
     },
     "require-dev": {
-        "alveby/atrium-menus": "^0.2",
-        "alveby/atrium-news": "^0.2",
-        "alveby/atrium-pages": "^0.2",
-        "alveby/atrium-theme": "^0.2",
+        "alveby/atrium-menus": "^0.3",
+        "alveby/atrium-news": "^0.3",
+        "alveby/atrium-pages": "^0.3",
+        "alveby/atrium-theme": "^0.3",
         "orchestra/testbench": "^11.0",
         "phpunit/phpunit": "^12.5"
     },
@@ -55,7 +55,7 @@
             ]
         },
         "branch-alias": {
-            "dev-main": "0.2.x-dev"
+            "dev-main": "0.3.x-dev"
         }
     },
     "minimum-stability": "dev",
