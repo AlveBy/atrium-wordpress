@@ -19,7 +19,7 @@
         "polylang"
     ],
     "require": {
-        "php": "^8.3",
+        "php": "^8.4",
         "alveby/atrium": "^0.6",
         "illuminate/console": "^13.0",
         "illuminate/database": "^13.0",
